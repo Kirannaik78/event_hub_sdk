@@ -1,0 +1,23 @@
+[project]
+name = "event-hub-sdk"
+packages = [{ include = "event_hub_sdk", from = "src" }]
+version = "0.1.0"
+description = "test"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "confluent-kafka (>=2.13.0,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "azure-schemaregistry (>=1.3.0,<2.0.0)",
+    "azure-identity (>=1.25.1,<2.0.0)",
+    "dataclasses-avroschema (>=0.66.2,<0.67.0)",
+    "pydantic (>=2.12.5,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
